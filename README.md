@@ -1,2 +1,12 @@
 # forecast_contact_center
 Forecast e dimensionamento de contact center com SQL e Python (dados simulados)
+
+## Sobre os dados
+
+Dados **simulados**, gerados com apoio de IA a partir de premissas de negócio que defini para um contact center de telefonia móvel pós-paga. Não representam nenhuma empresa ou cliente real.
+
+| Arquivo (pasta `bases/`) | Conteúdo |
+| --- | --- |
+| `base_intradiario_24meses_2025_2026.csv` | Visão diária, jan/2025 a dez/2026 (730 dias) |
+| `base_intrahora_24meses_2025_2026.csv` | Intervalos de 30 minutos (35.040 linhas) |
+| `eventos_atipicos_2025.csv` | Três dias com eventos atípicos em 2025 |
