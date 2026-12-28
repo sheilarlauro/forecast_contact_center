@@ -15,7 +15,7 @@ Dados **simulados**, gerados com apoio de IA a partir de premissas de negócio q
 
 - [x] Carga e tratamento dos dados em SQL
 - [x] Análise exploratória e gráficos
-- [ ] Previsão de referência, WAPE e viés
+- [x] Previsão de referência, WAPE e viés
 - [ ] Modelo com calendário e previsão intrahora
 - [ ] Dimensionamento com Erlang C
 
