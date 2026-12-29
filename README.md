@@ -16,7 +16,8 @@ Dados **simulados**, gerados com apoio de IA a partir de premissas de negócio q
 - [x] Carga e tratamento dos dados em SQL
 - [x] Análise exploratória e gráficos
 - [x] Previsão de referência, WAPE e viés
-- [ ] Modelo com calendário e previsão intrahora
+- [x] Modelo com calendário (WAPE de 5,5% no teste)
+- [ ] Previsão intrahora
 - [ ] Dimensionamento com Erlang C
 
 O código está em `notebooks/01_carga_e_sql.ipynb`.
