@@ -15,7 +15,7 @@ Dados **simulados**, gerados com apoio de IA a partir de premissas de negócio q
 
 - Meta: nível de serviço mensal de 80% em até 20 segundos
 - Faturamento: por chamada
-- Praça São Paulo, escala 5x2, jornada de 7h12 (36h semanais), conforme Portaria MTE 2.141/2026, mediante convenção ou acordo coletivo (premissa do projeto)
+- Praça São Paulo, escala 5x2, jornada de 8h12 (36h semanais), conforme Portaria MTE 2.141/2026, mediante convenção ou acordo coletivo (premissa do projeto)
 - Base de cálculo: 3º dia de maior movimento (DMM)
 - Perdas de 22,8%: almoço e pausas NR-17 (16,3%), treinamento (3%), feedback/monitoria (1,5%) e pausa particular (2%)
 
