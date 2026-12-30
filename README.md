@@ -1,5 +1,5 @@
 # forecast_contact_center
-Forecast e dimensionamento de contact center com SQL e Python (dados simulados)
+Forecast e necessidade por intervalo de um contact center com SQL e Python (dados simulados)
 
 ## Sobre os dados
 
@@ -18,6 +18,6 @@ Dados **simulados**, gerados com apoio de IA a partir de premissas de negócio q
 - [x] Previsão de referência, WAPE e viés
 - [x] Modelo com calendário (WAPE de 5,5% no teste)
 - [x] Previsão intrahora
-- [ ] Dimensionamento com Erlang C
+- [x] Necessidade por intervalo com Erlang C
 
 O código está em `notebooks/01_carga_e_sql.ipynb`.
